@@ -40,6 +40,8 @@ html, body {
 
 hr {
 	border-top: 2px solid #4D4C7D;
+	margin-top: 5px;
+	margin-bottom: 15px;
 }
 
 select {
@@ -58,13 +60,13 @@ select option:hover {
 }
 
 h1 {
-	font-size: 200%;
-	letter-spacing: 5px;
+	/* font-size: 200%; */
+	/* letter-spacing: 5px; */
 }
 
 h2 {
-	font-size: 300%;
-	letter-spacing: 5px;
+	/* font-size: 300%; */
+	/* letter-spacing: 5px; */
 }
 
 h3 {
@@ -88,7 +90,7 @@ p a {
 	color: #fff;
 	border-radius: 0;
 	/* border-right: solid 1px white; */
-	font-size: 110%;
+	font-size: 120%;
 }
 
 .nav-pills>li>a:hover:not(.active) {
@@ -110,8 +112,10 @@ p a {
 }
 
 .nav-pills>li.active>a, .nav-pills>li.active>a:focus, .nav-pills>li.active>a:hover, .nav-pills>li>a:focus {
-	padding-top: 7px;
-	padding-bottom: 7px;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	margin-top: 10px;
+	margin-bottom: 10px;
 }
 
 .nav-pills>li>a, .nav-pills>li>a:focus, .nav-pills>li>a:hover, .nav-pills>li>a:focus {
@@ -452,6 +456,18 @@ form {
 	width: 100%;
 }
 
+.form-three-buttons {
+	display: flex;
+	justify-content: flex-end;
+	/* gap: 5px; */
+	width: 100%;
+}
+
+h1.display-1 {
+	font-size: x-large;
+	margin: 0;
+}
+
 /*media*/
 
 @media (min-width: 992px) and (max-width: 1200px) {
@@ -543,8 +559,8 @@ form {
 	}
 
 	.header h1 {
-		font-size: 280%;
-		letter-spacing: 5px;
+		/* font-size: 280%; */
+		/* letter-spacing: 5px; */
 	}
 
 	.header {
