@@ -4,26 +4,32 @@
 
 
 * {
-    font-family: 'Lato', sans-serif;
+	font-family: 'Lato', sans-serif;
 	padding: 0;
 }
+
 .w100 {
-font-weight: 100;
-}
-.w300 {
-font-weight: 300;
-}
-.w400 {
-font-weight: 400;
-}
-.w700 {
-font-weight: 700;
-}
-.w900 {
-font-weight: 500;
+	font-weight: 100;
 }
 
-body, html{
+.w300 {
+	font-weight: 300;
+}
+
+.w400 {
+	font-weight: 400;
+}
+
+.w700 {
+	font-weight: 700;
+}
+
+.w900 {
+	font-weight: 500;
+}
+
+body,
+html {
 	height: 100%;
 }
 
@@ -47,12 +53,12 @@ body, html{
 	transition: 0.2s ease-in-out;
 }
 
-.search-wrapper{
+.search-wrapper {
 	margin-top: 30vh;
 	width: 60%;
 }
 
-.search-logo{
+.search-logo {
 	text-align: center;
 	color: #fff;
 	font-size: 4rem;
@@ -60,11 +66,11 @@ body, html{
 	z-index: 10;
 }
 
-.search-logo span{
+.search-logo span {
 	font-weight: 700;
 }
 
-.btn.btn-search{
+.btn.btn-search {
 	border-radius: 0;
 	height: 50px;
 	background: #fff;
@@ -75,20 +81,20 @@ body, html{
 	padding-bottom: 10px;
 }
 
-.search-input{
+.search-input {
 	border: 0;
 	border-radius: 34px;
 	padding-left: 20px;
 }
 
-.search-input:focus{
+.search-input:focus {
 	border: 0;
 	outline: none;
 	-webkit-box-shadow: none;
 	box-shadow: none;
 }
 
-.form-control{
+.form-control {
 	padding: 0.75rem auto;
 }
 
@@ -96,32 +102,32 @@ body, html{
 	/* margin-top: 35vh; */
 }
 
-.main-nav li a{
+.main-nav li a {
 	text-decoration: none;
 	color: inherit;
 	border-bottom: none;
 }
 
-.main-nav li{
+.main-nav li {
 	border-bottom: 3px solid transparent;
 	font-size: 0.93em;
 	transition: 0.2s;
 }
 
-.main-nav li:hover{
+.main-nav li:hover {
 	border-color: white;
 }
 
-.main-nav li.active{
+.main-nav li.active {
 	border-color: white;
 }
 
-.main-nav li.active:hover{
+.main-nav li.active:hover {
 	border-color: white;
 }
 
-.navbar  {
-	font-family: 'Lobster', cursive; 
+.navbar {
+	font-family: 'Lobster', cursive;
 	list-style: none;
 	color: #fff;
 	font-size: 1.1em;
@@ -146,29 +152,32 @@ body, html{
 	}
 }
 
-@media only screen and (max-width: 991px){
-	.search-wrapper{
+@media only screen and (max-width: 991px) {
+	.search-wrapper {
 		width: 80%;
 	}
 }
 
-@media only screen and (max-width: 767px){
-	.remove{
+@media only screen and (max-width: 767px) {
+	.remove {
 		display: none;
 	}
-	.navbar{
+
+	.navbar {
 		justify-content: left;
 	}
-	.navbar-menu{
+
+	.navbar-menu {
 		padding-top: 20px;
 	}
-	.search-logo{
+
+	.search-logo {
 		font-size: 2.5rem;
 	}
 }
 
-@media only screen and (max-width: 575px){
-	.search-logo{
+@media only screen and (max-width: 575px) {
+	.search-logo {
 		font-size: 2rem;
 	}
 }
