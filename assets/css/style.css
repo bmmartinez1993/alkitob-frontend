@@ -293,6 +293,11 @@ textarea.form-control {
 	padding-top: 0;
 }
 
+.thumbnail .caption {
+    /* padding: 10px; */
+    padding-top: 0;
+    color: #333;
+}
 
 .thumbnail-wrapper {
 	background-size: cover;
@@ -495,6 +500,10 @@ input[type="file"] {
 
 .text-no-margin {
 	margin-top: 0;
+}
+
+.text-no-padding {
+	padding-top: 2px;
 }
 
 .navbar-collapse {
