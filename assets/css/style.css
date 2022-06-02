@@ -459,7 +459,7 @@ form {
 .form-three-buttons {
 	display: flex;
 	justify-content: flex-end;
-	/* gap: 5px; */
+	gap: 5px;
 	width: 100%;
 }
 
@@ -635,4 +635,11 @@ h1.display-1 {
 		flex-flow: column wrap;
 		justify-content: center;
 	}
+
+	.form-three-buttons {
+		gap: 0;
+		display: flex;
+		flex-flow: column wrap;
+		justify-content: center;
+	}	
 }
