@@ -74,6 +74,15 @@ h3 {
 	color: #676B79;
 }
 
+h4 {
+	margin-bottom: 5px;
+}
+
+h6 {
+	margin-bottom: 5px;
+
+}
+
 /*tags + classes*/
 
 
@@ -108,7 +117,7 @@ p a {
 .nav-pills>li>a:focus {
 	color: #fff;
 	background-color: #363062;
-	border-radius: 30px;
+	border-radius: 20px;
 
 }
 
@@ -170,6 +179,14 @@ textarea.form-control {
 	resize: none;
 }
 
+.form-control {
+	border-radius: 16.5px;
+}
+
+/* label {
+	padding-left: 10px;
+} */
+
 .contentBlock p {
 	color: #676B79;
 }
@@ -210,6 +227,7 @@ textarea.form-control {
 
 .btn {
 	margin-left: 0;
+	border-radius: 16.5px;
 }
 
 .btn-primary {
@@ -271,39 +289,52 @@ textarea.form-control {
 	display: inline;
 } */
 
-.thumbnail-wrapper{
-    background-size: cover;
+.caption {
+	padding-top: 0;
+}
+
+
+.thumbnail-wrapper {
+	background-size: cover;
+	margin: 5px;
+}
+
+.thumbnail {
+	border-radius: 16.5px;
+	padding: 10px;
 }
 
 .customThumbnail {
-	height: 180px;
+	height: 178px;
 	width: auto;
 	text-align: center;
-    backdrop-filter: blur(20px);
+	backdrop-filter: blur(20px);
+	border-radius: 20px;
 }
 
-.customThumbnail > img {
+.customThumbnail>img {
 	height: 100%;
 	width: auto;
 	margin: auto;
 }
 
 .productItem {
-	height: 200px;
+	height: 210px;
 	border: solid 1px #CCC;
 	padding: 10px;
 	margin-bottom: 15px;
+	border-radius: 20px;
 }
 
 .productItem .col {
-    padding: 0;
+	padding: 0;
 }
 
-.productItem .col:nth-child(2){
+.productItem .col:nth-child(2) {
 	padding-left: 15px;
 }
 
-.productItem .productDescription{
+.productItem .productDescription {
 	padding-left: 15px;
 }
 
@@ -433,6 +464,7 @@ input[type="file"] {
 .container .jumbotron,
 .container-fluid .jumbotron {
 	/* background-color: ; */
+	border-radius: 16.5px;
 }
 
 .jumbotronLeft {
@@ -458,6 +490,10 @@ input[type="file"] {
 }
 
 .text-center {
+	margin-top: 0;
+}
+
+.text-no-margin {
 	margin-top: 0;
 }
 
@@ -599,7 +635,10 @@ h1.display-1 {
 	.productItem .col:nth-child(2) {
 		padding-left: 0;
 	}
-
+	
+	.card-margin {
+		margin: 10px;
+	}
 }
 
 @media (max-width: 767px) {
@@ -703,5 +742,9 @@ h1.display-1 {
 
 	.productItem .col:nth-child(2) {
 		padding-left: 0;
+	}
+
+	.card-margin {
+		margin: 10px;
 	}
 }
