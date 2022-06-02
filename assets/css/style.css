@@ -34,13 +34,14 @@ body {
 	min-height: 100vh;
 }
 
-html, body {
+html,
+body {
 	height: 90%;
 }
 
 hr {
 	border-top: 2px solid #4D4C7D;
-	margin-top: 5px;
+	margin-top: 10px;
 	margin-bottom: 15px;
 }
 
@@ -108,17 +109,23 @@ p a {
 	color: #fff;
 	background-color: #363062;
 	border-radius: 30px;
-	
+
 }
 
-.nav-pills>li.active>a, .nav-pills>li.active>a:focus, .nav-pills>li.active>a:hover, .nav-pills>li>a:focus {
+.nav-pills>li.active>a,
+.nav-pills>li.active>a:focus,
+.nav-pills>li.active>a:hover,
+.nav-pills>li>a:focus {
 	padding-top: 10px;
 	padding-bottom: 10px;
 	margin-top: 10px;
 	margin-bottom: 10px;
 }
 
-.nav-pills>li>a, .nav-pills>li>a:focus, .nav-pills>li>a:hover, .nav-pills>li>a:focus {
+.nav-pills>li>a,
+.nav-pills>li>a:focus,
+.nav-pills>li>a:hover,
+.nav-pills>li>a:focus {
 	display: block;
 	width: 100%;
 	overflow: hidden;
@@ -179,12 +186,13 @@ textarea.form-control {
 	border: 0;
 	float: left;
 	background-color: #4D4C7D;
-	border-color:#4D4C7D;
+	border-color: #4D4C7D;
 	margin-left: 5px;
 }
 
-.navbar-inverse .navbar-toggle:focus, .navbar-inverse .navbar-toggle:hover {
-    background-color: #4D4C7D;
+.navbar-inverse .navbar-toggle:focus,
+.navbar-inverse .navbar-toggle:hover {
+	background-color: #4D4C7D;
 }
 
 .wrapper {
@@ -359,29 +367,22 @@ textarea.form-control {
 
 .longButton {
 	width: 100%;
-	margin-bottom: 15px;
+	margin-bottom: 10px;
 }
 
-.likeButton {
-	color: black;
-	text-decoration: none;
-}
-
-.likeButton:hover {
-	color: #0804DC;
-	font-size: large;
-	transition: font-size 0.2s;
-
-}
-
-.searchBar {
-	margin: 0 0 5% 0;
-	padding: 2%;
+.buttonNoPadding {
+	width: 100%;
 }
 
 .searchBarItem {
-	margin-bottom: 2%;
+	/* padding: 5px; */
+	background-color: white;
+	margin-bottom: 10px;
+	border-radius: 5px;
+	padding: 0;
+
 }
+
 
 input[type="file"] {
 	display: none;
@@ -409,13 +410,13 @@ input[type="file"] {
 }
 
 .jumbotronLeft {
-    top: 0;	
+	top: 0;
 	margin-right: 10px;
 }
 
 .jumbotronRight {
-    top: 0;
-    margin-left: 10px;
+	top: 0;
+	margin-left: 10px;
 }
 
 .jumbotronMinHeight {
@@ -466,6 +467,7 @@ form {
 h1.display-1 {
 	font-size: x-large;
 	margin: 0;
+	padding-top: 5px;
 }
 
 /*media*/
@@ -475,7 +477,8 @@ h1.display-1 {
 		background-color: white;
 	}
 
-	.container .jumbotron, .container-fluid .jumbotron {
+	.container .jumbotron,
+	.container-fluid .jumbotron {
 		max-height: 400px;
 	}
 
@@ -527,7 +530,8 @@ h1.display-1 {
 		background-color: white;
 	}
 
-	.container .jumbotron, .container-fluid .jumbotron {
+	.container .jumbotron,
+	.container-fluid .jumbotron {
 		max-height: 400px;
 	}
 
@@ -609,7 +613,8 @@ h1.display-1 {
 		font-size: 200%;
 	}
 
-	.container .jumbotron, .container-fluid .jumbotron {
+	.container .jumbotron,
+	.container-fluid .jumbotron {
 		max-height: 400px;
 	}
 
@@ -641,5 +646,5 @@ h1.display-1 {
 		display: flex;
 		flex-flow: column wrap;
 		justify-content: center;
-	}	
+	}
 }
