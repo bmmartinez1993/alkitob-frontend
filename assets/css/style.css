@@ -83,14 +83,14 @@ p a {
 }
 
 .header p {
-	font-size: 120%;
+	font-size: 110%;
 }
 
 .nav-pills>li>a {
 	color: #fff;
 	border-radius: 0;
 	/* border-right: solid 1px white; */
-	font-size: 120%;
+	font-size: 110%;
 }
 
 .nav-pills>li>a:hover:not(.active) {
