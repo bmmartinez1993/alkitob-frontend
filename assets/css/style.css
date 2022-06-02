@@ -173,8 +173,10 @@ textarea.form-control {
 
 .navbar-toggle {
 	border: 0;
+	float: left;
 	background-color: #4D4C7D;
 	border-color:#4D4C7D;
+	margin-left: 5px;
 }
 
 .navbar-inverse .navbar-toggle:focus, .navbar-inverse .navbar-toggle:hover {
@@ -429,7 +431,10 @@ input[type="file"] {
 }
 
 .navbar-collapse {
-	padding: 0;
+	padding-left: 0px;
+	padding-right: 0px;
+	/* padding: 5px; */
+	/* margin-bottom: 5px; */
 }
 
 .nav>li>a {
@@ -550,6 +555,11 @@ form {
 		border-right: none;
 	}
 
+	.nav-justified {
+		border: none !important;
+		margin-bottom: 5px;
+	}
+
 	.wrapper .img-bar {
 		border: none;
 	}
@@ -604,6 +614,7 @@ form {
 	}
 
 	.form-buttons {
+		gap: 0;
 		display: flex;
 		flex-flow: column wrap;
 		justify-content: center;
