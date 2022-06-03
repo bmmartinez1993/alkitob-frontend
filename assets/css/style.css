@@ -104,7 +104,12 @@ p a {
 }
 
 .nav-pills>li>a:hover:not(.active) {
-	background-color: #625FFC;
+	background-color: #363062;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	margin-top: 10px;
+	margin-bottom: 10px;
+	border-radius: 10px;
 }
 
 .nav-pills>li:last-child>a {
@@ -142,6 +147,13 @@ p a {
 	text-overflow: ellipsis;
 }
 
+ul > li {
+	padding-left: 10px;
+}
+
+ul > li:first-child {
+	padding-left: 0;
+}
 
 #navbarCollapse {
 	border: 0;
