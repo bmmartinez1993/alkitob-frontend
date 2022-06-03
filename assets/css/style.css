@@ -40,8 +40,8 @@ img {
 }
 
 hr {
-	border-top: 2px solid #4D4C7D;
-	margin-top: 10px;
+	border-top: 1.5px solid #6868b2;
+	margin-top: 0;
 	margin-bottom: 15px;
 }
 
@@ -56,7 +56,7 @@ select option {
 }
 
 select option:hover {
-	background-color: #625FFC;
+	background-color: #5250bb;
 	color: white;
 }
 
@@ -147,11 +147,11 @@ p a {
 	text-overflow: ellipsis;
 }
 
-ul > li {
+ul>li {
 	padding-left: 10px;
 }
 
-ul > li:first-child {
+ul>li:first-child {
 	padding-left: 0;
 }
 
@@ -244,23 +244,22 @@ textarea.form-control {
 
 .btn-primary {
 	background-color: white;
-	color: #3A37FB !important;
-	border: solid 2px #3A37FB;
+	color: #5250bb !important;
+	border: solid 2px #5250bb;
 }
 
 .btn-primary:hover,
 .btn-primary:focus {
-	background-color: #625FFC;
-	border: solid 2px #3A37FB;
+	background-color: #7676a6;
+	border: solid 2px #585885;
 	color: white !important;
 	transition: background-color 0.2s ease-out, color 0.2s;
 }
 
 .btn-warning {
 	background-color: white;
-	color: #3a37fb;
-	;
-	border: solid 2px #3A37FB;
+	color: #5f5dab;
+	border: solid 2px #5250bb;
 }
 
 .btn-warning:hover,
@@ -273,8 +272,8 @@ textarea.form-control {
 
 .btn-secondary {
 	background-color: white;
-	color: #7573FC;
-	border: solid 2px #7573FC;
+	color: #5250bb;
+	border: solid 2px #5250bb;
 	min-width: fit-content;
 	width: 17%;
 	font-size: medium;
@@ -306,9 +305,9 @@ textarea.form-control {
 }
 
 .thumbnail .caption {
-    /* padding: 10px; */
-    padding-top: 0;
-    color: #333;
+	/* padding: 10px; */
+	padding-top: 0;
+	color: #333;
 }
 
 .thumbnail-wrapper {
@@ -319,6 +318,9 @@ textarea.form-control {
 .thumbnail {
 	border-radius: 10px;
 	padding: 10px;
+	/* box-shadow: 2px 2px 3px #4D4C7D; */
+	box-shadow: 0 4px 8px 0 rgba(21, 15, 38, 0.2), 0 6px 20px 0 rgba(21, 15, 38, 0.19);
+
 }
 
 .customThumbnail {
@@ -341,6 +343,7 @@ textarea.form-control {
 	padding: 10px;
 	margin-bottom: 15px;
 	border-radius: 10px;
+	box-shadow: 0 4px 8px 0 rgba(21, 15, 38, 0.2), 0 6px 20px 0 rgba(21, 15, 38, 0.19);
 }
 
 .productItem .col {
@@ -393,10 +396,10 @@ textarea.form-control {
 }
 
 .topicTag {
-	border-color: #0804DC;
+	border-color: #5250bb;
 	border-width: 2px;
 	font-weight: bold;
-	color: #0804DC;
+	color: #5250bb;
 	margin-bottom: 5px;
 }
 
@@ -415,7 +418,7 @@ textarea.form-control {
 	margin-bottom: 80px;
 	padding: 15% 20% 15% 20%;
 	border-top-left-radius: 4%;
-	border: #02013C 2px solid;
+	border: #4D4C7D 2px solid;
 	border-right: none;
 	border-bottom: none;
 }
@@ -432,7 +435,7 @@ textarea.form-control {
 .nav .open>a:focus,
 .nav .open>a:hover {
 	background-color: #363062;
-	border-color: #337ab7;
+	border-color: #5957d0;
 }
 
 .nav-justified>.dropdown .dropdown-menu {
@@ -480,7 +483,7 @@ input[type="file"] {
 
 .container .jumbotron,
 .container-fluid .jumbotron {
-	/* background-color: ; */
+	background-color: #ededf2;
 	border-radius: 10px;
 }
 
@@ -508,6 +511,10 @@ input[type="file"] {
 	padding-top: 15px !important;
 	padding-bottom: 5px !important;
 	margin-bottom: 20px;
+}
+
+.jumbotronShadow {
+	box-shadow: 0 4px 5px 0 rgba(21, 15, 38, 0.2), 0 4px 15px 0 rgba(21, 15, 38, 0.19);
 }
 
 .text-center {
@@ -660,7 +667,7 @@ h1.display-1 {
 	.productItem .col:nth-child(2) {
 		padding-left: 0;
 	}
-	
+
 	.card-margin {
 		margin: 10px;
 	}
